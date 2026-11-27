@@ -1,0 +1,12 @@
+{
+  "name": "breach-notification-deadlines",
+  "version": "1.1.0",
+  "description": "Who to notify after a data breach and by what date: all US states, SEC, HIPAA, GDPR, UK. Sourced.",
+  "mcpServers": {
+    "breach-notification-deadlines": {
+      "httpUrl": "https://breach-notification-deadlines.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
