@@ -1,5 +1,7 @@
 # Data Breach Notification Deadlines
 
+[![Data Breach Notification Deadlines MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/breach-notification-deadlines/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/breach-notification-deadlines)
+
 Who to notify after a data breach and by what date: all US states, SEC, HIPAA, GDPR, UK. Sourced.
 
 **Endpoint:** `https://breach-notification-deadlines.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -21,6 +23,7 @@ Who to notify after a data breach and by what date: all US states, SEC, HIPAA, G
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http breach-notification-deadlines https://breach-notification-deadlines.nerolabs.workers.dev/mcp`
+- **Cline:** add `"breach-notification-deadlines": { "type": "streamableHttp", "url": "https://breach-notification-deadlines.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
 - **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/breach-notification-deadlines-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
